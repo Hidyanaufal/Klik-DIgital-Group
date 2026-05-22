@@ -25,7 +25,7 @@ function Navbar() {
           </li>
 
           <li className="relative group">
-            <a href="#" className="hover:text-blue-500 transition">
+            <a href="#news" className="hover:text-blue-500 transition">
               News
             </a>
           </li>
@@ -74,7 +74,7 @@ function Navbar() {
           </li>
 
           <li className="relative group">
-            <a href="#" className="hover:text-blue-500 transition">
+            <a href="#contact" className="hover:text-blue-500 transition">
               Contact Us
             </a>
           </li>

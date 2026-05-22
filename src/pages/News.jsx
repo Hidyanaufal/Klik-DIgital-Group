@@ -7,7 +7,7 @@ import foto5 from "../assets/foto5.png";
 
 function News() {
   return (
-    <section className="py-20 px-20 bg-gray-100">
+    <section id="news" className="py-20 px-20 bg-gray-100">
       <h2 className="text-3xl font-bold mb-10">Berita Terbaru</h2>
 
       <div className="grid md:grid-cols-4 gap-8">

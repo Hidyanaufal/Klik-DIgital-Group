@@ -2,7 +2,7 @@ import logo from '../assets/logo.png'
 
 function Footer() {
   return (
-    <footer className="bg-black/80  text-gray-300">
+    <footer id="contact" className="bg-black/80  text-gray-300">
       <div className="max-w-7xl mx-auto px-6 py-10 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
 
         {/* Brand */}
@@ -50,9 +50,9 @@ function Footer() {
 
           {/* Social Media */}
           <div className="flex space-x-4">
-            <a href="#" className="hover:text-white">Instagram</a>
-            <a href="#" className="hover:text-white">Facebook</a>
-            <a href="#" className="hover:text-white">TikTok</a>
+            <a href="https://instagram.com/klikdigitalgroup.official" className="hover:text-white">Instagram</a>
+            {/* <a href="#" className="hover:text-white">Facebook</a> */}
+            <a href="https://tiktok.com/@klikdigitalofficial" className="hover:text-white">TikTok</a>
           </div>
         </div>
 
