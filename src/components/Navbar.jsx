@@ -68,10 +68,68 @@ function Navbar() {
           </li>
 
           <li className="relative group">
-            <a href="#" className="hover:text-blue-500 transition">
-              Products & Service
-            </a>
-          </li>
+          {/* Menu utama */}
+          <button className="flex items-center gap-1 hover:text-blue-500 transition">
+            Products & Service
+
+            {/* Icon panah */}
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-4 h-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+
+          {/* Dropdown */}
+          <ul className="absolute left-0 mt-2 hidden group-hover:block bg-black/95 border border-white/10 shadow-2xl rounded-xl w-56 py-2 z-50 backdrop-blur-xl">
+            
+            <li>
+              <a
+                href="#"
+                className="block px-4 py-2 text-white hover:bg-white/10 transition rounded-lg"
+              >
+                Dapur KLIK
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#"
+                className="block px-4 py-2 text-white hover:bg-white/10 transition rounded-lg"
+              >
+                KLIK Logistic
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#"
+                className="block px-4 py-2 text-white hover:bg-white/10 transition rounded-lg"
+              >
+                KLIK Digital
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#"
+                className="block px-4 py-2 text-white hover:bg-white/10 transition rounded-lg"
+              >
+                KLIK Media
+              </a>
+            </li>
+
+          </ul>
+        </li>
 
           <li className="relative group">
             <a href="#contact" className="hover:text-blue-500 transition">
